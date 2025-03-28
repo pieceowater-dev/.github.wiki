@@ -8,7 +8,7 @@ Start by exploring the [Contribution Guide](https://github.com/pieceowater-dev/.
 
 2. Dive into [GitOps](https://github.com/pieceowater-dev/.github/wiki/GitOps).
 
-3. Manage [Repo names and Contributors](https://github.com/pieceowater-dev/.github/wiki/Repositories)
+3. Manage [Repo names and Contributors](https://github.com/pieceowater-dev/.github/wiki/Repositories).
 
 4. Embrace [Code Recycling](https://github.com/pieceowater-dev/.github/wiki/Reuse).
 
@@ -18,10 +18,12 @@ Start by exploring the [Contribution Guide](https://github.com/pieceowater-dev/.
 
 7. Write [Commit Messages That Sing](https://github.com/pieceowater-dev/.github/wiki/Commit-Messages).
 
-8. Don't forget [Logging](https://github.com/pieceowater-dev/.github/wiki/Logging)
+8. Don't forget [Logging](https://github.com/pieceowater-dev/.github/wiki/Logging).
 
-9. What about [Security](https://github.com/pieceowater-dev/.github/wiki/Security)
+9. What about [Security](https://github.com/pieceowater-dev/.github/wiki/Security).
 
 10. Tame the [Dependency Beast](https://github.com/pieceowater-dev/.github/wiki/Dependencies).
 
 11. Avoid the [Hardcode Trap](https://github.com/pieceowater-dev/.github/wiki/Hardcode).
+
+12. Outthink [Overfetching](https://github.com/pieceowater-dev/.github/wiki/Versioning/Overfetching).
