@@ -168,6 +168,8 @@ main
 - `test`: the branch for testing changes, used by testers before merging into `main`.
 - `feature/*`: short-lived branches for developing new features or fixes.
 
+> **Note**: In the original Trunk Based Development (TBD) methodology, only the `main` branch and short-lived feature branches are used. The inclusion of `dev` and `test` branches in this guide is an adaptation to provide additional flexibility for testing and staging changes.
+
 ```
 main
   |
