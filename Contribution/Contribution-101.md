@@ -1,5 +1,7 @@
 # Repository Contribution Guide
 
+Russian localized version: [Contribution Guide RU](ru_Contribution-101.md)
+
 ## Table of Contents
 1. [Git Flow](#git-flow)
    - [Main Branches](#main-branches)

@@ -1,1 +1,3 @@
---- pieceowater ---
+---
+Thank you for visiting our wiki!  
+---
