@@ -131,6 +131,9 @@ To streamline GitOps workflows, you can set up CI pipelines in each repository t
 4. **Triggers Cluster Reconciliation**:  
    - Tools like ArgoCD monitor the GitOps repository for changes, compare the actual state of the cluster with the desired state, and apply updates to bring the cluster to the desired state.
 
+
+![GitOps Pipeline](./gitops_pipeline.png)
+
 ---
 
 ### Security Considerations
