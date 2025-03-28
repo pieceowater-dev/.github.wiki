@@ -22,9 +22,9 @@ app/
 │   └── pkg/
 │       ├── mymodule/
 │       │   ├── ctrl/     # Controllers for the module
-│       │       └── mymodule_ctrl.go
+│       │       └── mymodule.ctrl.go
 │       │   ├── svc/      # Services for the module
-│       │       └── mymodule_svc.go
+│       │       └── mymodule.svc.go
 │       │   └── mymodule_module.go
 │       └── router.go     # Application routing
 │── go.mod                # Go module definition
