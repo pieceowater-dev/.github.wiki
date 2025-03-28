@@ -1,6 +1,6 @@
 # Repository Contribution Guide
 
-Russian localized version: [Contribution Guide RU](ru_Contribution-101.md)
+Russian localized version: [Contribution Guide RU](https://github.com/pieceowater-dev/.github/wiki/RU-Contribution-101)
 
 ## Table of Contents
 1. [Git Flow](#git-flow)
