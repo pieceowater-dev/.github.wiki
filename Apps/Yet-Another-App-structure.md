@@ -60,6 +60,33 @@ app/
 
 ---
 
+## Clean Architecture and Domain-Driven Design (DDD)
+
+This project is designed with **Clean Architecture** and **Domain-Driven Design (DDD)** principles in mind. These approaches ensure that your application is flexible, maintainable, and scalable. Here's how:
+
+### Clean Architecture Principles
+- **Separation of Concerns**: Each layer of the application has a specific responsibility, ensuring that business logic, infrastructure, and user interfaces are decoupled.
+- **Independence**: The core business logic is independent of frameworks, databases, or external systems, making it easier to test and adapt to changes.
+- **Flexibility Between Layers**: You can freely define interactions between layers using interfaces, allowing you to swap implementations (e.g., changing a database or HTTP framework) without affecting the core logic.
+
+### Domain-Driven Design (DDD)
+- **Focus on the Domain**: The application is built around the business domain, with clear boundaries and responsibilities for each module.
+- **Entities and Value Objects**: Use entities to represent core business objects and value objects for immutable data.
+- **Aggregates and Repositories**: Group related entities into aggregates and use repositories to manage their persistence.
+- **Application Services**: Encapsulate business use cases in services, ensuring that the domain logic remains clean and reusable.
+
+### Design Patterns and Interfaces
+- **Design Patterns**: You can implement patterns like Dependency Injection, Factory, or Strategy to enhance flexibility and maintainability.
+- **Interfaces**: Define interfaces for services, repositories, or external dependencies to decouple implementations and enable easier testing.
+
+### Do What You Want Between Layers
+This architecture gives you the freedom to:
+- Add or modify layers as needed.
+- Use different design patterns to solve specific problems.
+- Replace or extend implementations without breaking the application.
+
+---
+
 ## Getting Started
 
 1. **Clone the Repository**  

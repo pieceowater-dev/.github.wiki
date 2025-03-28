@@ -1,7 +1,5 @@
 # Repository Contribution Guide
 
-Russian localized version: [Contribution Guide RU](https://github.com/pieceowater-dev/.github/wiki/RU-Contribution-101)
-
 ## Table of Contents
 1. [Git Flow](#git-flow)
    - [Main Branches](#main-branches)
@@ -270,6 +268,9 @@ main
 - **Change Isolation**: Developers and testers work in separate branches, not affecting `main`.
 - **Flexibility**: Allows testing changes before they reach production.
 - **CI/CD Compatibility**: Changes go through multiple verification stages, reducing the risk of production errors.
+- **Feature Toggles (Flags)**: Use feature toggles to enable or disable features in production without requiring code changes or deployments.
+- **Branch by Abstraction**: Implement changes incrementally by abstracting new functionality behind interfaces, reducing the need for long-lived branches.
+- **Continuous Code Review**: Encourage frequent and incremental code reviews to maintain code quality and ensure faster feedback loops.
 
 ---
 
