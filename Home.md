@@ -26,4 +26,4 @@ Start by exploring the [Contribution Guide](https://github.com/pieceowater-dev/.
 
 11. Avoid the [Hardcode Trap](https://github.com/pieceowater-dev/.github/wiki/Hardcode).
 
-12. Outthink [Overfetching](https://github.com/pieceowater-dev/.github/wiki/Versioning/Overfetching).
+12. Outthink [Overfetching](https://github.com/pieceowater-dev/.github/wiki/Overfetching).
